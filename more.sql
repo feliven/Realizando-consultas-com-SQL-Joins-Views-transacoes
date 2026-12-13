@@ -1,3 +1,3 @@
-select p.nome, p.preco from produtos p group by p.nome, p.preco having p.preco > (select avg(p.preco) from produtos p);
+SELECT p.nome, p.preco FROM produtos AS p GROUP BY p.nome, p.preco HAVING p.preco > (SELECT AVG(p.preco) FROM produtos AS p);
 
-select p.nome, p.preco from produtos p group by p.preco having p.preco > (select avg(p.preco) from produtos p);
+SELECT p.nome, p.preco FROM produtos AS p GROUP BY p.preco HAVING p.preco > (SELECT AVG(p.preco) FROM produtos AS p);

@@ -47,7 +47,8 @@ CREATE TABLE pedidos (
   idcliente TEXT,
   datahorapedido DATETIME,
   status VARCHAR(50),
-  FOREIGN KEY (idcliente) REFERENCES clientes (id) ON DELETE CASCADE
+  FOREIGN KEY (idcliente) REFERENCES clientes (id)
+    ON DELETE CASCADE
 );
 
 CREATE TABLE itenspedidos (
@@ -56,6 +57,8 @@ CREATE TABLE itenspedidos (
   quantidade INTEGER,
   precounitario DECIMAL(10, 2),
   PRIMARY KEY (idpedido, idproduto),
-  FOREIGN KEY (idpedido) REFERENCES pedidos (id) ON DELETE CASCADE,
-  FOREIGN KEY (idproduto) REFERENCES produtos (id) ON DELETE CASCADE
-)
+  FOREIGN KEY (idpedido) REFERENCES pedidos (id)
+    ON DELETE CASCADE,
+  FOREIGN KEY (idproduto) REFERENCES produtos (id)
+    ON DELETE CASCADE
+);
