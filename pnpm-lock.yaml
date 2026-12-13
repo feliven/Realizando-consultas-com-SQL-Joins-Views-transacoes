@@ -1,0 +1,40 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      prettier:
+        specifier: ^3.10.2
+        version: 3.10.2
+      prettier-plugin-sql-cst:
+        specifier: ^0.27.0
+        version: 0.27.0
+
+packages:
+
+  prettier-plugin-sql-cst@0.27.0:
+    resolution: {integrity: sha512-/sVSwkHMlscYQ3B379UdCxJoWMFIBF5caWgktTUUGQfJ7L4u+UYEPuutetaTGcpjA5g9pwLp0N19XeQ/dIbbkA==}
+
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+    engines: {node: '>=14'}
+    hasBin: true
+
+  sql-parser-cst@0.48.0:
+    resolution: {integrity: sha512-A/qN+/77xz2d/BFy0oCtiCRfixx0nZyRs5ZijrrJ8ppJyV151bvTgtydZ2iZMxoCk0EuEom3yteeg2LeSGDSnQ==}
+
+snapshots:
+
+  prettier-plugin-sql-cst@0.27.0:
+    dependencies:
+      prettier: 3.10.2
+      sql-parser-cst: 0.48.0
+
+  prettier@3.10.2: {}
+
+  sql-parser-cst@0.48.0: {}

@@ -1,0 +1,13 @@
+{
+  "plugins": ["prettier-plugin-sql-cst"],
+  "overrides": [
+    {
+      "files": "*.sql",
+      "options": {
+        "printWidth": 170,
+        "sqlFunctionCase": "upper",
+        "sqlIdentifierCase": "preserve"
+      }
+    }
+  ]
+}
